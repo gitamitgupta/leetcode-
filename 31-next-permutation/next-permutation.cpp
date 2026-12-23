@@ -12,7 +12,7 @@ public:
         return;
         
       }
-      reverse(nums.begin()+pvoit+1,nums.end());
+      sort(nums.begin()+pvoit+1,nums.end());
       int swapind;
       for(int i=pvoit+1;i<n;i++){
         if(nums[i]>nums[pvoit]){
