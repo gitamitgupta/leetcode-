@@ -14,7 +14,7 @@ public:
         return prev;
     }
     ListNode* reverseKGroup(ListNode* head, int k) {
-        if(head == nullptr || head->next == nullptr || k == 1) return head;
+        // if(head == nullptr || head->next == nullptr || k == 1) return head;
         int cnt=1;
         ListNode* temp=head;
         while(cnt!=k){
